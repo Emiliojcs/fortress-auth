@@ -1,0 +1,53 @@
+# Archivos de configuración local (CONTRASEÑAS - NUNCA SUBIR)
+config/db.php
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+error_log
+php_errors.log
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporal
+tmp/
+temp/
+
+# Archivos de documentación para desarrollo (no necesarios en repo público)
+CHECKLIST_GRABACION.md
+YOUTUBE_INFO.md
+PHP_VS_JAVASCRIPT.md
+GUION_VIDEO.md
+GIT_COMANDOS.md
+
+# Node modules (si llegaras a usar npm)
+node_modules/
+
+# Composer (si llegaras a usar)
+vendor/
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Archivos de sesión PHP
+sessions/
+
+# Videos y archivos grandes
+*.mp4
+*.avi
+*.mov
+*.mkv
